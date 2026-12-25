@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="152" viewBox="0 0 800 152" role="img" aria-label="VanXQ — Tinkering Lab &amp; Systems Notes">
+  <defs>
+    <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f6f8fa" />
+      <stop offset="100%" stop-color="#ffffff" />
+    </linearGradient>
+    <pattern id="grid-light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#eaeef2" stroke-width="0.85" />
+    </pattern>
+    <clipPath id="frame-clip-light">
+      <rect x="0.5" y="0.5" width="799" height="151" rx="10" ry="10" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame-clip-light)">
+    <rect width="800" height="152" fill="url(#bg-light)" />
+    <rect width="800" height="152" fill="url(#grid-light)" opacity="0.90" />
+  </g>
+
+  <rect x="0.5" y="0.5" width="799" height="151" rx="10" ry="10" fill="none" stroke="#d0d7de" stroke-width="1" />
+
+  <!-- Left architectural accent bar -->
+  <rect x="30" y="30" width="3" height="92" rx="1.5" fill="#0969da" />
+
+  <!-- Title & descriptor -->
+  <text x="50" y="59" fill="#1f2328" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="27" font-weight="700" letter-spacing="-0.6">VanXQ</text>
+  <text x="154" y="59" fill="#656d76" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="400">/  tinkering lab &amp; systems notes</text>
+
+  <!-- Subtitle -->
+  <text x="50" y="91" fill="#424a53" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="400">折腾 macOS 原生工具、自组家庭 NAS 基建与本地 AI 工作流。</text>
+
+  <!-- Subtle bottom domain strip -->
+  <text x="50" y="118" fill="#656d76" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="0.2">macOS Native  ·  Home NAS  ·  Zero-Trust Mesh  ·  Local Tooling</text>
+
+  <!-- Right status pill -->
+  <g transform="translate(670, 38)">
+    <rect x="0" y="0" width="100" height="28" rx="14" fill="#ffffff" stroke="#d0d7de" stroke-width="1" />
+    <circle cx="16" cy="14" r="3.5" fill="#1a7f37" />
+    <text x="28" y="18" fill="#1f2328" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500">building</text>
+  </g>
+</svg>
