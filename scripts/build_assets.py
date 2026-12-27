@@ -135,8 +135,12 @@ def verify_readme() -> None:
     readme = README_PATH.read_text(encoding="utf-8")
     for rel in ("./assets/header-dark.svg", "./assets/header-light.svg"):
         assert rel in readme, f"README.md missing reference to {rel}"
+    for marker in ("<!-- recent_releases:start -->", "<!-- recent_releases:end -->"):
+        assert readme.count(marker) == 1, f"README.md must contain exactly one {marker}"
     for placeholder in ("TODO", "TBD", "example.com", "your@email"):
         assert placeholder not in readme, f"Placeholder {placeholder!r} found in README.md"
+    for private_leak in ("obsidian-v", "obsidian-research-vault", "icme2027", "hwnas"):
+        assert private_leak not in readme.lower(), f"Private identifier {private_leak!r} leaked in README.md"
 
 
 def main() -> None:

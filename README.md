@@ -6,6 +6,19 @@
 
 <br />
 
+### Selected Projects · 开源作品
+
+| Project | Overview | Stack |
+| :--- | :--- | :--- |
+| **[SnapSeal](https://github.com/VanXQ/SnapSeal)** | 100% 离线原生 macOS 截图、贴图、全矢量标注与本地 Apple Vision 智能脱敏工具（`~1.8 MB` 包体 · `~22 MB` 空载内存 · `0.0%` CPU · 零网络权限） | `Swift 6` · `AppKit` · `Vision` |
+
+### Latest Releases · 近期发版
+
+<!-- recent_releases:start -->
+- [**SnapSeal** `v1.1.0`](https://github.com/VanXQ/SnapSeal/releases/tag/v1.1.0) · `2026-12-25`
+- [**SnapSeal** `v1.0.0`](https://github.com/VanXQ/SnapSeal/releases/tag/v1.0.0) · `2026-12-25`
+<!-- recent_releases:end -->
+
 ### What I Tinker With · 平时在折腾
 
 | 领域 · Area | 折腾记录 · Highlights |
