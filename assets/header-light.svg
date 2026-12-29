@@ -27,10 +27,10 @@
   <text x="154" y="59" fill="#656d76" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="400">/  tinkering lab &amp; systems notes</text>
 
   <!-- Subtitle -->
-  <text x="50" y="91" fill="#424a53" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="400">折腾 macOS 原生工具、自组家庭 NAS 基建与本地 AI 工作流。</text>
+  <text x="50" y="91" fill="#424a53" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="400">折腾极简原生 macOS 工具矩阵、自组家庭 NAS 基建与本地工作流。</text>
 
   <!-- Subtle bottom domain strip -->
-  <text x="50" y="118" fill="#656d76" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="0.2">macOS Native  ·  Home NAS  ·  Zero-Trust Mesh  ·  Local Tooling</text>
+  <text x="50" y="118" fill="#656d76" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="0.2">macOS Native  ·  Zero-AppKit CLIs  ·  Home NAS  ·  Zero-Trust Mesh</text>
 
   <!-- Right status pill -->
   <g transform="translate(670, 38)">

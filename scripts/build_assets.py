@@ -18,8 +18,8 @@ README_PATH = ROOT / "README.md"
 CONFIG = {
     "handle": "VanXQ",
     "descriptor": "/  tinkering lab & systems notes",
-    "subtitle": "折腾 macOS 原生工具、自组家庭 NAS 基建与本地 AI 工作流。",
-    "tags": "macOS Native  ·  Home NAS  ·  Zero-Trust Mesh  ·  Local Tooling",
+    "subtitle": "折腾极简原生 macOS 工具矩阵、自组家庭 NAS 基建与本地工作流。",
+    "tags": "macOS Native  ·  Zero-AppKit CLIs  ·  Home NAS  ·  Zero-Trust Mesh",
     "status": "building",
     "width": 800,
     "height": 152,
@@ -139,7 +139,22 @@ def verify_readme() -> None:
         assert readme.count(marker) == 1, f"README.md must contain exactly one {marker}"
     for placeholder in ("TODO", "TBD", "example.com", "your@email"):
         assert placeholder not in readme, f"Placeholder {placeholder!r} found in README.md"
-    for private_leak in ("obsidian-v", "obsidian-research-vault", "icme2027", "hwnas"):
+    for private_leak in (
+        "obsidian-v",
+        "obsidian-research-vault",
+        "icme2027",
+        "hwnas",
+        "ha500",
+        "tailb2c131",
+        "192.168.",
+        "/users/van_xq",
+        "van local dev signer",
+        "vancast",
+        "vanclean",
+        "vandays",
+        "vanvoice",
+        "mac-ops",
+    ):
         assert private_leak not in readme.lower(), f"Private identifier {private_leak!r} leaked in README.md"
 
 
